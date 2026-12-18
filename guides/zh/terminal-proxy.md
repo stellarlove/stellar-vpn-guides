@@ -1,5 +1,3 @@
----
-
 # 终端代理配置：让 git、npm、pip、brew、curl 走 Stellar
 
 **结论：Stellar 开启 TUN 模式后终端流量已经自动走线路，不需要配代理。** 只有在你关闭 TUN、或者只想让某几个工具走代理时，才需要下面的命令。本地 HTTP 代理端口默认 `8668`，SOCKS5 端口默认 `1080`，以客户端设置页或 `stellar-helper ctl state` 显示的为准。
@@ -37,7 +35,10 @@ SSH 方式的 `git@github.com` 不走 HTTP 代理，可在 `~/.ssh/config` 里�
 
 ```
 Host github.com
-  ProxyCommand nc -X connect -x 127.0.0.1:8668 %h %p
+  Hostname ssh.github.com
+  Port 443
+  User git
+  ProxyCommand nc -X 5 -x 127.0.0.1:1080 %h %p
 ```
 
 ### npm / pnpm / yarn
@@ -89,3 +90,5 @@ curl -I https://api.anthropic.com
 **公司 VPN 和 Stellar 一起用？** 先连公司 VPN，再开 Stellar 智能模式，内网地址放进 `NO_PROXY`。
 
 大多数情况下开着 Stellar 的 TUN 智能模式就够了，这些配置留给需要精细控制的人。[下载 Stellar](https://stellar.dog/downloads)。
+
+这些片段的可复制版本在 GitHub：[stellarlove/stellar-vpn-guides](https://github.com/stellarlove/stellar-vpn-guides)。

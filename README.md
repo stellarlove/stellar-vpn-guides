@@ -15,6 +15,14 @@ Practical, copy-pasteable guides for people who need Google, Instagram, YouTube,
 | [回国后哪些网站和 App 需要 VPN](guides/zh/what-needs-vpn-in-china.md) | [Which sites and apps need a VPN in China](guides/en/what-needs-vpn-in-china.md) |
 | [docker pull 超时怎么办](guides/zh/docker-pull-in-china.md) | [docker pull times out in China](guides/en/docker-pull-in-china.md) |
 | [国内下载 Hugging Face 模型](guides/zh/huggingface-in-china.md) | [Downloading Hugging Face models from China](guides/en/huggingface-in-china.md) |
+| [Codex CLI 国内使用：代理环境变量、登录卡住和 403 的解决办法](guides/zh/codex-cli-in-china.md) | [Codex CLI in China: proxy environment variables, stuck login and the 403 region error](guides/en/codex-cli-in-china.md) |
+| [Gemini CLI 国内使用：User location is not supported 和登录卡住的解决办法](guides/zh/gemini-cli-in-china.md) | [Gemini CLI in China: 'User location is not supported' and stuck login](guides/en/gemini-cli-in-china.md) |
+| [Cursor、VS Code Copilot 国内连不上：代理设置和 Model not available 的原因](guides/zh/cursor-copilot-in-china.md) | [Cursor and VS Code Copilot in China: proxy settings and the 'Model not available' error](guides/en/cursor-copilot-in-china.md) |
+| [GitHub 国内克隆慢、push 超时、连不上：git 代理和 SSH 走 443 的写法](guides/zh/github-slow-in-china.md) | [GitHub slow or unreachable in China: git proxy settings and SSH over port 443](guides/en/github-slow-in-china.md) |
+| [Homebrew 国内安装慢、超时：代理设置和镜像的边界](guides/zh/homebrew-proxy-in-china.md) | [Homebrew slow or timing out in China: proxy settings and what mirrors cannot fix](guides/en/homebrew-proxy-in-china.md) |
+| [pip、conda、uv 国内下载超时：代理设置和镜像管不到的地方](guides/zh/pip-conda-proxy-in-china.md) | [pip, conda and uv timing out in China: proxy settings and what mirrors miss](guides/en/pip-conda-proxy-in-china.md) |
+| [npm、yarn、pnpm 国内安装超时：代理设置和 postinstall 下载失败](guides/zh/npm-proxy-in-china.md) | [npm, yarn and pnpm timing out in China: proxy settings and failing postinstall downloads](guides/en/npm-proxy-in-china.md) |
+| [Ollama 国内拉模型慢、卡住：给后台服务设代理的正确方法](guides/zh/ollama-pull-slow-in-china.md) | [Ollama pull slow or stuck in China: setting the proxy on the background service](guides/en/ollama-pull-slow-in-china.md) |
 
 ## Scripts · 脚本
 

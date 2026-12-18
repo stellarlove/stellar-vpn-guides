@@ -1,5 +1,3 @@
----
-
 # Terminal proxy setup: route git, npm, pip, brew and curl through Stellar
 
 **In short: with Stellar's TUN mode on, terminal traffic is already routed and you need none of this.** These commands are for when TUN is off or you want only certain tools proxied. The local HTTP proxy port defaults to `8668` and SOCKS5 to `1080`; confirm in the client settings or with `stellar-helper ctl state`.
@@ -37,7 +35,10 @@ SSH remotes (`git@github.com`) ignore HTTP proxies; add to `~/.ssh/config`:
 
 ```
 Host github.com
-  ProxyCommand nc -X connect -x 127.0.0.1:8668 %h %p
+  Hostname ssh.github.com
+  Port 443
+  User git
+  ProxyCommand nc -X 5 -x 127.0.0.1:1080 %h %p
 ```
 
 ### npm / pnpm / yarn
@@ -88,4 +89,6 @@ curl -I https://api.anthropic.com
 
 **Corporate VPN together with Stellar?** Connect the corporate VPN first, then Stellar in smart mode, with internal ranges in `NO_PROXY`.
 
-Most people just leave Stellar's TUN smart mode on; this page is for fine-grained control. [Download Stellar](https://stellar.dog/downloads).
+Most people just leave Stellar's TUN smart mode on; this page is for fine-grained control. [Download Stellar](https://stellar.dog/en/downloads).
+
+Copy-ready versions of these snippets are on GitHub: [stellarlove/stellar-vpn-guides](https://github.com/stellarlove/stellar-vpn-guides).

@@ -1,3 +1,6 @@
-# ~/.ssh/config — git@github.com through Stellar's HTTP proxy
+# ~/.ssh/config — git@github.com through Stellar's SOCKS5 port, over 443
 Host github.com
-  ProxyCommand nc -X connect -x 127.0.0.1:8668 %h %p
+  Hostname ssh.github.com
+  Port 443
+  User git
+  ProxyCommand nc -X 5 -x 127.0.0.1:1080 %h %p
