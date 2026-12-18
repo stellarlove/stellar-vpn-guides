@@ -2,7 +2,7 @@
 # Install the standalone Stellar Helper CLI on Linux (amd64/arm64) or macOS.
 # Usage: curl -fsSL https://raw.githubusercontent.com/stellarlove/stellar-vpn-guides/main/scripts/install-stellar-helper.sh | bash
 set -euo pipefail
-VERSION="${STELLAR_HELPER_VERSION:-8.3.1}"
+VERSION="${STELLAR_HELPER_VERSION:-10.5.3}"
 BASE="https://apps.stellar.international"
 OS="$(uname -s)"
 case "$OS" in

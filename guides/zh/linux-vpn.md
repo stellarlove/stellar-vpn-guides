@@ -37,7 +37,7 @@ chmod +x Stellar-*.AppImage
 
 ```bash
 ARCH=amd64   # arm64 机器改成 arm64
-curl -L -o stellar-helper.tar.gz "https://apps.stellar.international/stellar-helper-8.3.1-linux-${ARCH}.tar.gz"
+curl -L -o stellar-helper.tar.gz "https://apps.stellar.international/stellar-helper-10.5.3-linux-${ARCH}.tar.gz"
 tar xzf stellar-helper.tar.gz
 sudo install -m 0755 stellar-helper /usr/local/bin/stellar-helper
 stellar-helper login                                   # 输入账号密码

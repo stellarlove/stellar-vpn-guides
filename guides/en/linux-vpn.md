@@ -37,7 +37,7 @@ If FUSE is missing, install `fuse` or `libfuse2`, or run with `--appimage-extrac
 
 ```bash
 ARCH=amd64   # use arm64 on arm64 machines
-curl -L -o stellar-helper.tar.gz "https://apps.stellar.international/stellar-helper-8.3.1-linux-${ARCH}.tar.gz"
+curl -L -o stellar-helper.tar.gz "https://apps.stellar.international/stellar-helper-10.5.3-linux-${ARCH}.tar.gz"
 tar xzf stellar-helper.tar.gz
 sudo install -m 0755 stellar-helper /usr/local/bin/stellar-helper
 stellar-helper login                                   # account email and password
